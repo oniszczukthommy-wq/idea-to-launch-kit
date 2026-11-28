@@ -7,6 +7,8 @@
 
 # AI 产品从想法到上线 · 开发工具包
 
+本仓库由 [@oniszczukthommy-wq](https://github.com/oniszczukthommy-wq) 归档与维护。
+
 **不懂代码，也能做出并上线一个 AI 产品**
 
 你只管想清楚要做什么；写代码、跑测试、做界面、部署上线，交给编码 AI。
